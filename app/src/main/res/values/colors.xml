@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Palette derived from the TKE gradient logo brief:
+      • A deep industrial steel background (near-black with slight blue cast)
+      • The TKE red used only for overrun / destructive highlights
+      • Clean white/grey surfaces for data
+    Do NOT repurpose tke_red for generic accents — it carries semantic meaning.
+-->
+<resources>
+    <color name="tke_red">#E4002B</color>
+    <color name="tke_red_dim">#B20022</color>
+
+    <color name="steel_900">#0E141B</color>
+    <color name="steel_800">#141C25</color>
+    <color name="steel_700">#1C2733</color>
+    <color name="steel_600">#273340</color>
+    <color name="steel_500">#3A4856</color>
+    <color name="steel_400">#5A6B7C</color>
+
+    <color name="surface_light">#F6F7F9</color>
+    <color name="surface_mid">#E3E6EA</color>
+    <color name="ink">#111418</color>
+    <color name="ink_muted">#4A5260</color>
+
+    <color name="divider_light">#D6DAE0</color>
+    <color name="divider_dark">#2A3540</color>
+
+    <color name="ok_green">#1F8A5A</color>
+</resources>

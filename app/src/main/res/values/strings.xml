@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lift Tracker</string>
+    <string name="app_name_long">TKE Lift Tracker</string>
+
+    <!-- Home -->
+    <string name="home_title">Sites</string>
+    <string name="home_empty">No sites yet. Tap + to add one.</string>
+    <string name="home_add_site">Add New Site</string>
+    <string name="home_filter_all">All</string>
+    <string name="home_filter_active">Active</string>
+    <string name="home_filter_complete">Complete</string>
+    <string name="home_filter_archived">Archived</string>
+
+    <!-- New job wizard -->
+    <string name="new_site_title">New Site</string>
+    <string name="new_site_step1">Site details</string>
+    <string name="new_site_step2">Lifts</string>
+    <string name="new_site_step3">Tasks</string>
+    <string name="new_site_job_name">Site / Job name</string>
+    <string name="new_site_start_date">Start date</string>
+    <string name="new_site_duration">Duration (weeks)</string>
+    <string name="new_site_lift_count">Number of lifts</string>
+    <string name="new_site_lift_count_hint">Lift 1, Lift 2… renameable later</string>
+    <string name="new_site_finish">Create site</string>
+
+    <!-- Lift tabs -->
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_weekly">Weekly Entry</string>
+    <string name="tab_summary">Summary</string>
+    <string name="tab_exports">Exports</string>
+
+    <!-- Task columns -->
+    <string name="col_include">Incl.</string>
+    <string name="col_task">Task</string>
+    <string name="col_baseline">Baseline</string>
+    <string name="col_override">Override</string>
+    <string name="col_actual">Actual</string>
+    <string name="col_remaining">Remaining</string>
+    <string name="col_done">Done</string>
+
+    <!-- Weekly -->
+    <string name="weekly_hint">Tap a cell to enter hours for a week</string>
+    <string name="weekly_total">Total</string>
+
+    <!-- Summary -->
+    <string name="summary_baseline">Included baseline total</string>
+    <string name="summary_actual">Actual total</string>
+    <string name="summary_remaining">Remaining total</string>
+    <string name="summary_duration">% duration elapsed</string>
+
+    <!-- Exports -->
+    <string name="export_a3">A3 Site Sheet (PDF)</string>
+    <string name="export_summary">Summary (PDF)</string>
+    <string name="export_xlsx">Flat Excel (read-only)</string>
+    <string name="export_backup">Encrypted backup (.ltbak)</string>
+    <string name="export_share_via">Share via…</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Backup &amp; Restore</string>
+    <string name="backup_export">Export encrypted backup</string>
+    <string name="backup_import">Import .ltbak file</string>
+    <string name="backup_passphrase">Passphrase</string>
+    <string name="backup_passphrase_confirm">Confirm passphrase</string>
+    <string name="backup_warning_update">About to install an update? Export a backup first.</string>
+    <string name="backup_restore_warning">Restoring will REPLACE all current data. Continue?</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="rename">Rename</string>
+</resources>

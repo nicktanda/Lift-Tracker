@@ -1,0 +1,17 @@
+# Build outputs
+/build
+/app/build
+/.gradle
+/.idea
+/local.properties
+
+# Keystores — never commit
+*.jks
+*.keystore
+
+# OS cruft
+.DS_Store
+*.iml
+
+# Do commit
+# /gradle/wrapper/gradle-wrapper.jar   (binary — regenerate locally)

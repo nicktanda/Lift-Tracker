@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base app theme — Compose owns most styling; this governs the splash + system bars. -->
+    <style name="Theme.LiftTracker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/steel_900</item>
+        <item name="android:navigationBarColor">@color/steel_900</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash theme: solid steel background with the TKE brandmark centered.
+         The actual app UI takes over as soon as MainActivity composes. -->
+    <style name="Theme.LiftTracker.Splash" parent="Theme.LiftTracker">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

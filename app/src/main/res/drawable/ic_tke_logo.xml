@@ -1,0 +1,27 @@
+<!--
+    PLACEHOLDER brandmark.
+
+    The real asset (a red→magenta gradient "TKE" lockup) must be placed at
+    res/drawable-xxhdpi/ic_tke_logo.png (or as an imported vector drawable).
+    When you replace it, delete this XML so the PNG takes precedence.
+
+    Do NOT recolor, stretch or crop the supplied artwork — brand guidelines forbid it.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="64dp"
+    android:viewportWidth="240"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#E4002B"
+        android:pathData="M8,10 L72,10 L72,20 L48,20 L48,54 L32,54 L32,20 L8,20 Z" />
+    <path
+        android:fillColor="#E4002B"
+        android:pathData="M84,10 L100,10 L100,28 L116,10 L136,10 L114,34 L138,54 L118,54 L100,38 L100,54 L84,54 Z" />
+    <path
+        android:fillColor="#E4002B"
+        android:pathData="M148,10 L202,10 L202,20 L164,20 L164,28 L196,28 L196,36 L164,36 L164,44 L202,44 L202,54 L148,54 Z" />
+    <path
+        android:fillColor="#B20022"
+        android:pathData="M212,42 L232,42 L232,54 L212,54 Z" />
+</vector>

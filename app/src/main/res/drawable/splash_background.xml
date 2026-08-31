@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Solid steel backdrop + centered TKE brandmark. Replace ic_tke_logo with the
+     supplied gradient PNG (place at res/drawable-xxhdpi/ic_tke_logo.png) for
+     the true brand rendering. The vector placeholder keeps the build green. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="@color/steel_900" />
+    </item>
+    <item
+        android:drawable="@drawable/ic_tke_logo"
+        android:gravity="center" />
+</layer-list>

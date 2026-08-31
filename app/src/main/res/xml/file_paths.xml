@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Generated exports live under getExternalFilesDir("exports") — safe to share. -->
+    <external-files-path name="exports" path="exports/" />
+    <external-files-path name="backups" path="backups/" />
+    <cache-path name="shared_cache" path="shared/" />
+</paths>
